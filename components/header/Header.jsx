@@ -1,4 +1,6 @@
 "use client";
+import logo from '@/public/favicon.ico'
+import Image from 'next/image'
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -57,8 +59,13 @@ export default function Header() {
       <div className="mx-auto max-w-7xl h-full px-6 flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2">
-          <div className="w-10 h-2 bg-black rounded-full" />
-          <span className="text-sm font-semibold text-black">Smilebaton</span>
+          <Image 
+            src={logo} 
+            alt="sysco Logo" 
+            width={42} 
+            height={42}
+            className="rounded-sm"
+          />
         </Link>
 
         {/* Navigation */}

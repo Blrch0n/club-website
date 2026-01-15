@@ -2,7 +2,7 @@
   "nav": {
     "top": "Top",
     "about": "About",
-    "project": "Project",
+    "project": "The Project",
     "member": "Member",
     "recruit": "Recruit",
     "news": "News",
@@ -11,5 +11,10 @@
   "language": {
     "current": "English",
     "select": "Select Language"
+  },
+  "footer": {
+    "collaboration": "For inquiries about corporate collaboration, please contact us from here.",
+    "contact": "Contact",
+    "copyright": "© Sys&CoTech All Rights Reserved"
   }
 }
